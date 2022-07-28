@@ -1,6 +1,8 @@
-# This is our homepage of wiki
+# This is our homepage of the wiki
 #MOCK UP:
+![Identification of 1807025](https://github.com/TUSHI26/Cardiac-Recorder/blob/rakib/rakib.png)
 ![Identification of 1807026](https://github.com/TUSHI26/Cardiac-Recorder/blob/tushi/wiki.png)
+
 
 ![](https://github.com/TUSHI26/Cardiac-Recorder/blob/main/signup%20page.png)
 ![](https://github.com/TUSHI26/Cardiac-Recorder/blob/main/login.png)
