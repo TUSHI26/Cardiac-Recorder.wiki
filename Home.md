@@ -9,5 +9,7 @@
 ![](https://github.com/TUSHI26/Cardiac-Recorder/blob/main/newmeasurement.png)
 ![](https://github.com/TUSHI26/Cardiac-Recorder/blob/main/new%20measurement.png)
 ![](https://github.com/TUSHI26/Cardiac-Recorder/blob/main/measurementlist.png)
-!![app video](https://github.com/TUSHI26/Cardiac-Recorder/blob/main/video-1659008926.mp4)
-![Problem Description](https://github.com/TUSHI26/Cardiac-Recorder/blob/main/Problem%20Description.pptx)
+
+[app video](https://github.com/TUSHI26/Cardiac-Recorder/blob/main/video-1659008926.mp4)
+
+[Problem Description](https://github.com/TUSHI26/Cardiac-Recorder/blob/main/Problem%20Description.pptx)
