@@ -2,6 +2,19 @@
 #MOCK UP:
 ![Identification of 1807025](https://github.com/TUSHI26/Cardiac-Recorder/blob/rakib/rakib.png)
 ![Identification of 1807026](https://github.com/TUSHI26/Cardiac-Recorder/blob/tushi/wiki.png)
+#unit video uploaded
+https://github.com/TUSHI26/Cardiac-Recorder/blob/main/unit.mkv
+#ui video uploaded
+#newmeasure
+https://github.com/TUSHI26/Cardiac-Recorder/blob/main/new.mp4
+#mainactivity
+https://github.com/TUSHI26/Cardiac-Recorder/blob/main/mani.mp4
+#home
+https://github.com/TUSHI26/Cardiac-Recorder/blob/main/home.mp4
+#measure
+https://github.com/TUSHI26/Cardiac-Recorder/blob/main/measre.mp4
+#app
+https://github.com/TUSHI26/Cardiac-Recorder/blob/main/app.mp4
 
 
 ![](https://github.com/TUSHI26/Cardiac-Recorder/blob/main/signup%20page.png)
