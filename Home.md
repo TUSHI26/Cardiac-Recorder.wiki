@@ -2,9 +2,9 @@
 #MOCK UP:
 ![Identification of 1807025](https://github.com/TUSHI26/Cardiac-Recorder/blob/rakib/rakib.png)
 ![Identification of 1807026](https://github.com/TUSHI26/Cardiac-Recorder/blob/tushi/wiki.png)
-#unit video uploaded
+#unit testing video uploaded
 https://github.com/TUSHI26/Cardiac-Recorder/blob/main/unit.mkv
-#ui video uploaded
+#ui testing video uploaded
 #newmeasure
 https://github.com/TUSHI26/Cardiac-Recorder/blob/main/new.mp4
 #mainactivity
